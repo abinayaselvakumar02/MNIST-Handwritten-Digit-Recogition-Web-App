@@ -1,0 +1,5 @@
+
+tensorflow>=2.16.1,<2.21
+gradio>=4.44.1,<6
+numpy>=1.26,<2.2
+pillow>=10.0
