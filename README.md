@@ -117,19 +117,13 @@ Gradio will display a local URL in the terminal. Open that URL in your browser t
 
 ## Application Screenshots
 
-Create a folder named `screenshots` in the repository and add your actual screenshots using the exact filenames below.
-
 ### Valid Prediction
 
-This screenshot should show a successfully uploaded handwritten digit and the model's prediction with its confidence score.
-
-![Valid Prediction](screenshots/valid_prediction.png)
+![Valid Prediction](valid_prediction.png)
 
 ### Invalid Input
 
-This screenshot should show the application's response when a blank image is uploaded.
-
-![Invalid Input](screenshots/invalid_input.png)
+![Invalid Input](invalid_input.png)
 
 ## Model Card
 
