@@ -71,8 +71,8 @@ The model achieved **98.8% test accuracy** in the recorded evaluation.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd YOUR_REPOSITORY_FOLDER
+git clone https://github.com/abinayaselvakumar02/MNIST-Handwritten-Digit-Recogition-Web-App
+cd MNIST-Handwritten-Digit-Recogition-Web-App
 ```
 
 Replace the placeholders with your actual GitHub repository URL and folder name.
@@ -178,17 +178,15 @@ This application should be used responsibly for learning and demonstration. Pred
 After adding the notebook and both screenshots, the repository can be organized as follows:
 
 ```text
-MNIST-Handwritten-Digit-Recognition/
+MNIST-Handwritten-Digit-Recogition-Web-App/
 │
 ├── app.py
 ├── mnist_cnn.keras
 ├── requirements.txt
 ├── README.md
 ├── MNIST_Handwritten_Digit_Web_App.ipynb
-│
-└── screenshots/
-    ├── valid_prediction.png
-    └── invalid_input.png
+├── valid_prediction.png
+└── invalid_input.png
 ```
 
 ## Requirements
